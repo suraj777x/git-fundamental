@@ -1,2 +1,3 @@
 I am start lurn Git fundamental ha ha ha
-second line change 
+second line change
+third line change in file 
