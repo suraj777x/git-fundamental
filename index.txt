@@ -2,5 +2,4 @@
 I am start lurn Git fundamental ha ha ha
 second line change
 third line change in file
-heloo bhai log kese ho aap log
-hii pooja kaishi to tum  
+heloo bhai log kese ho aap   
