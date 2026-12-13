@@ -1,5 +1,1 @@
-
-I am start lurn Git fundamental ha ha ha
-second line change
-third line change in file
-heloo bhai log kese ho aap   
+1. First line in index.txt 
