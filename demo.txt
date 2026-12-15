@@ -7,3 +7,4 @@
 =======
 5. Fifted line add in demo.txt
 >>>>>>> main
+6. seven line add in demo.txt
