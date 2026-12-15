@@ -2,4 +2,8 @@
 2. Second line add 
 3. Third line add 
 4. Fourth line add in index.txt
+<<<<<<< HEAD
 5. new Fifted line add index.txt
+=======
+5. Sixed line add in index.txt
+>>>>>>> main
